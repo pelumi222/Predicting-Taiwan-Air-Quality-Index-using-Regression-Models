@@ -1,0 +1,6 @@
+matplotlib
+numpy
+pandas>=2.2
+scikit-learn>=1.4
+seaborn
+xgboost
